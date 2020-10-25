@@ -9,7 +9,7 @@ Antes de introducirse en el manejo y funcionamiento de ésta aplicación es reco
 * Typescript
 * MySQL
 
-#Requerimientos
+# Requerimientos
 Para correr la aplicación, es necesario instalar las imágenes de docker mencionadas en daw-project.
 
 
