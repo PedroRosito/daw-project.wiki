@@ -4,6 +4,8 @@
 * [Requerimientos](#Requerimientos)
 * [Ejecutando la aplicación](#Ejecutando-la-aplicación)
 * [Funcionamiento de la aplicación](#Funcionamiento-de-la-aplicación)
+* [Finalizando la aplicación](#Finalizando-la-aplicación)
+* [Licencia](#Licencia)
 # Introducción
 Smart Home es una aplicación que corre sobre el template daw-project. La misma simula el manejo básico de una casa a través de una aplicación web.<br>
 Esta aplicación fue desarrollada como trabajo final de la materia Desarrollo de aplicaciones web de la carrera de especialización en internet de las cosas de la UBA. <br>
@@ -27,7 +29,8 @@ Una vez hecho esto entrar a la carpeta daw-project con `cd daw-project` y luego 
 Para verificar que todo haya funcionado correctamente, abra un navegador y diríjase a http://localhost:8000, debería ver una página como la siguiente.
 <br> <br>
 [[https://github.com/PedroRosito/daw-project/blob/master/doc/mainpage.png|alt=mainpage]]
-
+<br><br>
+Si en una primera ejecución algo no funciona correctamente, diríjase a la ventana de comandos y presione "ctrl + c" y luego ingrese el siguiente comando `docker-compose down`. Una vez hecho esto pruebe a levantar nuevamente el docker-compose.
 # Funcionamiento de la aplicación
 ## Página principal
 En la página principal puede identificar la lista de dispositivos asociados a la base de datos del smart home. Desde ésta página es posible modificar la información de cada dispositivo o su estado (apagado o prendido).
@@ -51,6 +54,9 @@ Si en cambio clickea en la opción de quitar dispositivo verá una lista de los 
 [[https://github.com/PedroRosito/daw-project/blob/master/doc/deletepage.png|alt=deletepage]]
 
 ## Funcionamiento a nivel interno
+### Estilos
+Todos los estilos y funciones relacionados con la apariencia de la aplicación, fueron implementados a través de la utilización de materializecss. <br>
+Materialize es un framework que facilita la implementación de estilos y funciones para aplicaciones tanto web como mobile. Para aprender más sobre éste framework, dirigirse a su [sitio web](https://materializecss.com/).
 ### Frontend
 El frontend de la aplicación está compuesto por archivos typescript y código html. El compilador de Typescript que viene integrado en el template utilizado se encarga de generar los archivos javascript necesarios para el funcionamiento de la aplicación web. <br>
 Desde el frontend se presenta la interfaz de usuario que permite la carga y modificación de los datos de los dispositivos.
@@ -63,7 +69,9 @@ En el siguiente diagrama puede verse de forma simplificada como se realiza la co
 </p>
 <br><br>
 El frontend envía peticiones mediante requests de tipo GET o POST, ya sea utilizando funciones de javascript o formularios HTML al backend el cuál las recibe a través de la API de express que utiliza los métodos app.get() o app.post().
- 
+
+# Finalizando la aplicación
+Una vez que quiera finalizar el uso de la aplicación, es conveniente realizar una limpieza correcta del espacio de trabajo. Para eso diríjase a la ventana de comandos sobre la que está corriendo el docker-compose y presione "ctrl + c", una vez detenidos los distintos contenedores ingrese el comando `docker-compose down`.
 # Licencia
 Este proyecto es publicado bajo licencia GPLV3+.
 
