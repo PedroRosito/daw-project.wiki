@@ -30,7 +30,7 @@ Para verificar que todo haya funcionado correctamente, abra un navegador y dirí
 <br> <br>
 [[https://github.com/PedroRosito/daw-project/blob/master/doc/mainpage.png|alt=mainpage]]
 <br><br>
-Si en una primera ejecución algo no funciona correctamente, diríjase a la ventana de comandos y presione "ctrl + c" y luego ingrese el siguiente comando `docker-compose down`. Una vez hecho esto pruebe a levantar nuevamente el docker-compose.
+Si en una primera ejecución algo no funciona correctamente, como por ejemplo que la lista de dispositivos aparezca vacía, diríjase a la ventana de comandos en la que esté corriendo el docker-compose y presione "ctrl + c" y , una vez detenidos todos los contenedores, ingrese el siguiente comando `docker-compose down`. Una vez hecho esto pruebe a levantar nuevamente el docker-compose.
 # Funcionamiento de la aplicación
 ## Página principal
 En la página principal puede identificar la lista de dispositivos asociados a la base de datos del smart home. Desde ésta página es posible modificar la información de cada dispositivo o su estado (apagado o prendido).
